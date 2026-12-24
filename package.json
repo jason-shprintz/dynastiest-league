@@ -38,6 +38,6 @@
     "subset-font": "^2.5.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.75.0",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   }
 }
