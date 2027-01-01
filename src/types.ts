@@ -30,7 +30,10 @@ interface CurrentChampion {
   year: string;
   record: string;
   points: number;
-  playoffRun: string;
+  playoffRun: {
+    semifinals: string;
+    finals: string;
+  };
 }
 
 interface ChampionRecord {

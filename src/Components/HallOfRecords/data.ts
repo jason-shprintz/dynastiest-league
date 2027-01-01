@@ -3,6 +3,12 @@ import { ChampionRecord } from '../../types';
 // Sample data - can be replaced with real data later
 const hallOfRecords: ChampionRecord[] = [
   {
+    year: '2026',
+    champion: '🥇 UzUrHead',
+    second: '🥈 jeffgottfried',
+    third: '🥉 JuiceMarr',
+  },
+  {
     year: '2025',
     champion: '🥇 jeffgottfried',
     second: '🥈 JuiceMarr',
@@ -41,11 +47,11 @@ const hallOfRecords: ChampionRecord[] = [
 ];
 
 const medalCounts = {
-  jeffgottfried: { gold: 1, silver: 1, bronze: 0 },
-  JuiceMarr: { gold: 1, silver: 1, bronze: 1 },
+  jeffgottfried: { gold: 1, silver: 2, bronze: 0 },
+  JuiceMarr: { gold: 1, silver: 1, bronze: 2 },
   ThatDudeStu: { gold: 0, silver: 0, bronze: 2 },
   awco: { gold: 1, silver: 0, bronze: 0 },
-  UzUrHead: { gold: 0, silver: 1, bronze: 2 },
+  UzUrHead: { gold: 1, silver: 1, bronze: 2 },
   mrnickelz12: { gold: 0, silver: 2, bronze: 0 },
   dendenoodles611: { gold: 2, silver: 1, bronze: 0 },
   swiff22: { gold: 1, silver: 0, bronze: 0 },
