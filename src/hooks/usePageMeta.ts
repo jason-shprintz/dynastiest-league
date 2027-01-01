@@ -21,7 +21,7 @@ const sectionMeta: Record<Section, { title: string; description: string }> = {
   champion: {
     title: 'Current Champion | The Dynastiest League',
     description:
-      '2025 Dynastiest League champion jeffgottfried. View season highlights and championship history.',
+      '2026 Dynastiest League champion UzUrHead. View season highlights and championship history.',
   },
   constitution: {
     title: 'League Constitution | The Dynastiest League',

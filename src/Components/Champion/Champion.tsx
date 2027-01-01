@@ -11,12 +11,15 @@ import {
 } from './Champion.styles';
 
 const currentChampion: CurrentChampion = {
-  team: 'Jaxon Flaxon Waxon',
-  owner: 'jeffgottfried',
-  year: '2025',
-  record: '12-2',
-  points: 1797.38,
-  playoffRun: 'Won semifinals 130.40-94.76, Won finals 137.20-83.94',
+  team: 'Bowers to the People',
+  owner: 'UzUrHead',
+  year: '2026',
+  record: '8-6',
+  points: 1668.76,
+  playoffRun: {
+    semifinals: '170.24-147.50',
+    finals: '119.04-102.94',
+  },
 };
 
 /**
@@ -50,21 +53,13 @@ const Champion = () => {
           </ChampionStat>
           <ChampionStat>
             <span className="label">Total Points:</span>
-            <span className="value">{currentChampion.points}*</span>
-          </ChampionStat>
-          <ChampionStat
-            style={{
-              textAlign: 'center',
-              width: '100%',
-              justifyContent: 'center',
-            }}
-          >
-            <span className="label">*Won Most Regular Season Points</span>
+            <span className="value">{currentChampion.points}</span>
           </ChampionStat>
         </ChampionStats>
         <PlayoffRun>
           <h3>Championship Run</h3>
-          <p>{currentChampion.playoffRun}</p>
+          <p>Semifinals: {currentChampion.playoffRun.semifinals}</p>
+          <p>Finals: {currentChampion.playoffRun.finals}</p>
         </PlayoffRun>
       </ChampionCard>
     </ChampionSection>
